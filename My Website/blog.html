@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Жаңадан бастаушы әзірлеушілерге пайдалы материалдар, кітаптар, курстар">
+    <title>Портфолио | Блог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">&lt;DevPortfolio /&gt;</a>
+                <button class="menu-toggle" aria-label="Меню ашу">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="languages.html">Тілдер</a></li>
+                    <li><a href="blog.html" class="active">Блог</a></li>
+                    <li><a href="projects.html">Жобалар</a></li>
+                    <li><a href="contact.html">Байланыс</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Блог — Пайдалы материалдар</h2>
+                    <p>Жаңадан бастаушы әзірлеушілерге арналған ресурстар мен кеңестер</p>
+                </div>
+
+                <div class="tips-list">
+                    <h3>📝 Жаңадан бастаушыларға кеңестер</h3>
+                    <ol>
+                        <li>Күн сайын код жазып, тәжірибе жинаңыз — теориядан практикаға өтіңіз.</li>
+                        <li>GitHub-та жобаларды сақтаңыз — бұл сіздің портфолиоңыз болады.</li>
+                        <li>Бір тілді терең үйреніп, кейін басқаларға кеңейіңіз.</li>
+                        <li>Ашық көз кодын оқып, тәжірибелі әзірлеушілердің стилін үйреніңіз.</li>
+                        <li>Қателерден қорықпаңыз — олар оқу процесінің табиғи бөлігі.</li>
+                        <li>IT қауымдастықтарына қосылыңыз: Stack Overflow, Dev.to, Telegram чаттар.</li>
+                    </ol>
+                </div>
+
+                <div class="filter-bar" data-filter-group="blog">
+                    <button class="btn btn-filter active" data-filter="all">Барлығы</button>
+                    <button class="btn btn-filter" data-filter="books">Кітаптар</button>
+                    <button class="btn btn-filter" data-filter="courses">Курстар</button>
+                    <button class="btn btn-filter" data-filter="youtube">YouTube</button>
+                    <button class="btn btn-filter" data-filter="articles">Мақалалар</button>
+                    <button class="btn btn-filter" data-filter="movies">Фильмдер</button>
+                </div>
+
+                <div class="blog-grid" id="blog-grid">
+                    <article class="blog-card" data-category="books">
+                        <div class="blog-card-img books">📚</div>
+                        <div class="blog-card-body">
+                            <h3>«Clean Code» — Robert C. Martin</h3>
+                            <p>Таза код жазу принциптері. Әр әзірлеуші оқуы керек классикалық кітап.</p>
+                            <a href="https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="books">
+                        <div class="blog-card-img books">📖</div>
+                        <div class="blog-card-body">
+                            <h3>«HTML and CSS» — Jon Duckett</h3>
+                            <p>Веб-әзірлеуді визуалды және оңай түсіндіретін ең үздік кітап жаңадан бастаушыларға.</p>
+                            <a href="https://www.htmlandcssbook.com/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="books">
+                        <div class="blog-card-img books">📕</div>
+                        <div class="blog-card-body">
+                            <h3>«Eloquent JavaScript» — Marijn Haverbeke</h3>
+                            <p>JavaScript тілін терең түсінуге көмектесетін тегін онлайн кітап.</p>
+                            <a href="https://eloquentjavascript.net/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="courses">
+                        <div class="blog-card-img courses">🎓</div>
+                        <div class="blog-card-body">
+                            <h3>freeCodeCamp</h3>
+                            <p>Тегін веб-әзірлеу курстары. HTML, CSS, JavaScript және React үйреніңіз.</p>
+                            <a href="https://www.freecodecamp.org/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="courses">
+                        <div class="blog-card-img courses">💻</div>
+                        <div class="blog-card-body">
+                            <h3>Яндекс.Практикум</h3>
+                            <p>Ресейдегі танымал онлайн-платформа. Веб-әзірлеу және фронтенд курстары.</p>
+                            <a href="https://practicum.yandex.ru/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="courses">
+                        <div class="blog-card-img courses">🌐</div>
+                        <div class="blog-card-body">
+                            <h3>Coursera — Web Development</h3>
+                            <p>Дүниежүзілік университеттердің веб-әзірлеу курстары. Сертификат алуға мүмкіндік.</p>
+                            <a href="https://www.coursera.org/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="youtube">
+                        <div class="blog-card-img youtube">▶️</div>
+                        <div class="blog-card-body">
+                            <h3>Traversy Media</h3>
+                            <p>Веб-әзірлеу бойынша практикалық видео-уроктар. HTML, CSS, JavaScript, React.</p>
+                            <a href="https://www.youtube.com/c/TraversyMedia" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="youtube">
+                        <div class="blog-card-img youtube">🎬</div>
+                        <div class="blog-card-body">
+                            <h3>Web Dev Simplified</h3>
+                            <p>Күрделі тақырыптарды қарапайым тілмен түсіндіретін арна.</p>
+                            <a href="https://www.youtube.com/c/WebDevSimplified" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="youtube">
+                        <div class="blog-card-img youtube">📺</div>
+                        <div class="blog-card-body">
+                            <h3>Fireship</h3>
+                            <p>Қысқа және қызықты видеолар. Технологияларды жылдам үйренуге көмектеседі.</p>
+                            <a href="https://www.youtube.com/c/Fireship" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="articles">
+                        <div class="blog-card-img articles">📰</div>
+                        <div class="blog-card-body">
+                            <h3>MDN Web Docs</h3>
+                            <p>HTML, CSS және JavaScript бойынша ең толық және сенімді анықтама.</p>
+                            <a href="https://developer.mozilla.org/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="articles">
+                        <div class="blog-card-img articles">📝</div>
+                        <div class="blog-card-body">
+                            <h3>CSS-Tricks</h3>
+                            <p>CSS техникалары, Flexbox, Grid және заманауи веб-дизайн мақалалары.</p>
+                            <a href="https://css-tricks.com/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="articles">
+                        <div class="blog-card-img articles">💼</div>
+                        <div class="blog-card-body">
+                            <h3>Dev.to — IT мансап мақалалары</h3>
+                            <p>Әзірлеушілер қауымдастығы. Мансап кеңестері, тәжірибе бөлісу.</p>
+                            <a href="https://dev.to/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="movies">
+                        <div class="blog-card-img movies">🎥</div>
+                        <div class="blog-card-body">
+                            <h3>The Social Network (2010)</h3>
+                            <p>Facebook құрылу тарихы. IT әлемінің мотивациялық фильм.</p>
+                            <a href="https://www.imdb.com/title/tt1285016/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="movies">
+                        <div class="blog-card-img movies">🍿</div>
+                        <div class="blog-card-body">
+                            <h3>Mr. Robot (сериал)</h3>
+                            <p>Кибербезопасность және хакерлік әлем. Техникалық детальдарға бай сериал.</p>
+                            <a href="https://www.imdb.com/title/tt4158110/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card" data-category="movies">
+                        <div class="blog-card-img movies">🎞️</div>
+                        <div class="blog-card-body">
+                            <h3>Silicon Valley (сериал)</h3>
+                            <p>IT стартаптар әлемі. Юмор мен технологиялардың үйлесімі.</p>
+                            <a href="https://www.imdb.com/title/tt2575988/" class="btn btn-outline" target="_blank" rel="noopener">Толығырақ</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Веб-әзірлеуші портфолио. HTML & CSS в действии.</p>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="contact.html">Байланыс</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

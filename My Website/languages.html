@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Өзекті бағдарламалау тілдері — Python, JavaScript, Java және басқалар">
+    <title>Портфолио | Бағдарламалау тілдері</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">&lt;DevPortfolio /&gt;</a>
+                <button class="menu-toggle" aria-label="Меню ашу">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="languages.html" class="active">Тілдер</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="projects.html">Жобалар</a></li>
+                    <li><a href="contact.html">Байланыс</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Өзекті бағдарламалау тілдері</h2>
+                    <p>Еңбек нарығында ең сұранысқа ие тілдер және олардың қолдану салалары</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="card lang-card" data-lang="python">
+                        <div class="lang-card-header">
+                            <div class="lang-icon python">Py</div>
+                            <h3>Python</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Жоғары деңгейлі, оқуға оңай тіл. AI, веб және автоматизация үшін.</p>
+                            <p class="lang-hover-desc">Guido van Rossum 1991 жылы жасады. Оқуға қарапайым синтаксисімен танымал.</p>
+                            <button class="btn btn-outline btn-more" data-target="python-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="python-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Жасанды интеллект және машиналық оқыту</li>
+                                <li>Веб-разработка (Django, Flask)</li>
+                                <li>Деректер талдау және автоматизация</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Google, Meta, Netflix, Spotify</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>YouTube, Instagram, Dropbox</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="javascript">
+                        <div class="lang-card-header">
+                            <div class="lang-icon javascript">JS</div>
+                            <h3>JavaScript</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Веб-әзірлеудің негізі. Браузерде және серверде жұмыс істейді.</p>
+                            <p class="lang-hover-desc">Brendan Eich 1995 жылы жасады. Веб-беттерді интерактивті етеді.</p>
+                            <button class="btn btn-outline btn-more" data-target="js-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="js-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Фронтенд веб-разработка</li>
+                                <li>Бэкенд (Node.js)</li>
+                                <li>Мобильді қосымшалар (React Native)</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Google, Meta, Amazon, Microsoft</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>Facebook, Gmail, Netflix</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="java">
+                        <div class="lang-card-header">
+                            <div class="lang-icon java">Jv</div>
+                            <h3>Java</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Кроссплатформалық, объектіге бағытталған тіл. Корпоративтік жүйелер үшін.</p>
+                            <p class="lang-hover-desc">James Gosling 1995 жылы Sun Microsystems компаниясында жасады.</p>
+                            <button class="btn btn-outline btn-more" data-target="java-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="java-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Корпоративтік қосымшалар</li>
+                                <li>Android мобильді қосымшалар</li>
+                                <li>Финанстық жүйелер</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Amazon, Google, Uber, Spotify</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>Android OS, Minecraft, LinkedIn</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="cpp">
+                        <div class="lang-card-header">
+                            <div class="lang-icon cpp">C++</div>
+                            <h3>C++</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Жоғары өнімділік тіл. Ойындар, жүйелік программалар үшін.</p>
+                            <p class="lang-hover-desc">Bjarne Stroustrup 1985 жылы C тілінің кеңейтілген нұсқасын жасады.</p>
+                            <button class="btn btn-outline btn-more" data-target="cpp-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="cpp-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Ойындар (Game Development)</li>
+                                <li>Жүйелік программалар</li>
+                                <li>Кибербезопасность</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Microsoft, Adobe, Electronic Arts</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>Windows OS, Photoshop, Unreal Engine</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="csharp">
+                        <div class="lang-card-header">
+                            <div class="lang-icon csharp">C#</div>
+                            <h3>C#</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Microsoft экожүйесінің негізгі тілі. Unity ойындар үшін.</p>
+                            <p class="lang-hover-desc">Anders Hejlsberg 2000 жылы Microsoft компаниясында жасады.</p>
+                            <button class="btn btn-outline btn-more" data-target="csharp-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="csharp-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>.NET веб-қосымшалар</li>
+                                <li>Unity ойындар</li>
+                                <li>Корпоративтік жүйелер</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Microsoft, Stack Overflow, Unity</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>Visual Studio, Unity Engine, Stack Overflow</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="php">
+                        <div class="lang-card-header">
+                            <div class="lang-icon php">PHP</div>
+                            <h3>PHP</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Веб-сайттардың бэкенд бөлігін жасауға арналған тіл.</p>
+                            <p class="lang-hover-desc">Rasmus Lerdorf 1994 жылы жасады. WordPress негізінде қолданылады.</p>
+                            <button class="btn btn-outline btn-more" data-target="php-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="php-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Веб-разработка (бэкенд)</li>
+                                <li>CMS жүйелері</li>
+                                <li>eCommerce платформалар</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Facebook, Slack, Mailchimp</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>WordPress, Facebook (бастапқы), Wikipedia</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="swift">
+                        <div class="lang-card-header">
+                            <div class="lang-icon swift">Sw</div>
+                            <h3>Swift</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Apple экожүйесінің заманауи тілі. iOS және macOS қосымшалар.</p>
+                            <p class="lang-hover-desc">Apple 2014 жылы iOS қосымшалар үшін Objective-C алмастыру үшін жасады.</p>
+                            <button class="btn btn-outline btn-more" data-target="swift-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="swift-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>iOS мобильді қосымшалар</li>
+                                <li>macOS десктоп қосымшалар</li>
+                                <li>watchOS және tvOS</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Apple, Airbnb, LinkedIn, Uber</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>App Store қосымшалары, Apple Music, Xcode</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="card lang-card" data-lang="go">
+                        <div class="lang-card-header">
+                            <div class="lang-icon go">Go</div>
+                            <h3>Go</h3>
+                        </div>
+                        <div class="lang-card-body">
+                            <p>Google жасаған тіл. Жоғары өнімді серверлік қосымшалар үшін.</p>
+                            <p class="lang-hover-desc">Robert Griesemer, Rob Pike және Ken Thompson 2009 жылы Google-да жасады.</p>
+                            <button class="btn btn-outline btn-more" data-target="go-details">Толығырақ</button>
+                        </div>
+                        <div class="lang-details" id="go-details">
+                            <h4>Қолдану салалары</h4>
+                            <ul>
+                                <li>Бұлтты сервистер</li>
+                                <li>Микросервистер</li>
+                                <li>Желілік программалар</li>
+                            </ul>
+                            <h4>Компаниялар</h4>
+                            <ul>
+                                <li>Google, Uber, Dropbox, Twitch</li>
+                            </ul>
+                            <h4>Танымал өнімдер</h4>
+                            <ul>
+                                <li>Docker, Kubernetes, Terraform</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-title" style="margin-top: 3rem;">
+                    <h2>Тілдерді салыстыру</h2>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Тіл</th>
+                                <th>Жасаған</th>
+                                <th>Жыл</th>
+                                <th>Негізгі саласы</th>
+                                <th>Қиындық</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Python</td>
+                                <td>Guido van Rossum</td>
+                                <td>1991</td>
+                                <td>AI, веб, автоматизация</td>
+                                <td>Оңай</td>
+                            </tr>
+                            <tr>
+                                <td>JavaScript</td>
+                                <td>Brendan Eich</td>
+                                <td>1995</td>
+                                <td>Веб-разработка</td>
+                                <td>Орташа</td>
+                            </tr>
+                            <tr>
+                                <td>Java</td>
+                                <td>James Gosling</td>
+                                <td>1995</td>
+                                <td>Корпоративтік, Android</td>
+                                <td>Орташа</td>
+                            </tr>
+                            <tr>
+                                <td>C++</td>
+                                <td>Bjarne Stroustrup</td>
+                                <td>1985</td>
+                                <td>Ойындар, жүйелер</td>
+                                <td>Қиын</td>
+                            </tr>
+                            <tr>
+                                <td>C#</td>
+                                <td>Anders Hejlsberg</td>
+                                <td>2000</td>
+                                <td>.NET, Unity</td>
+                                <td>Орташа</td>
+                            </tr>
+                            <tr>
+                                <td>PHP</td>
+                                <td>Rasmus Lerdorf</td>
+                                <td>1994</td>
+                                <td>Веб-бэкенд</td>
+                                <td>Оңай</td>
+                            </tr>
+                            <tr>
+                                <td>Swift</td>
+                                <td>Apple</td>
+                                <td>2014</td>
+                                <td>iOS, macOS</td>
+                                <td>Орташа</td>
+                            </tr>
+                            <tr>
+                                <td>Go</td>
+                                <td>Google</td>
+                                <td>2009</td>
+                                <td>Бұлт, микросервистер</td>
+                                <td>Орташа</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="chart-section">
+                    <div class="section-title">
+                        <h2>2026 жылғы тілдердің өзектілігі</h2>
+                        <p>Еңбек нарығындағы сұраныс деңгейі (%)</p>
+                    </div>
+                    <div class="chart-bars">
+                        <div class="chart-row">
+                            <span class="chart-label">Python</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 92%;">92%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">JavaScript</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 95%;">95%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Java</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 78%;">78%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">C++</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 65%;">65%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">C#</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 70%;">70%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Go</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 72%;">72%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Swift</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 68%;">68%</div>
+                            </div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">PHP</span>
+                            <div class="chart-bar-wrap">
+                                <div class="chart-bar" style="width: 55%;">55%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Веб-әзірлеуші портфолио. HTML & CSS в действии.</p>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="contact.html">Байланыс</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

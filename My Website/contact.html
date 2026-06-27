@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Байланыс — кері байланыс формасы және әлеуметтік желілер">
+    <title>Портфолио | Байланыс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">&lt;DevPortfolio /&gt;</a>
+                <button class="menu-toggle" aria-label="Меню ашу">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="languages.html">Тілдер</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="projects.html">Жобалар</a></li>
+                    <li><a href="contact.html" class="active">Байланыс</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Байланыс</h2>
+                    <p>Маған хабарлама жіберіңіз немесе әлеуметтік желілер арқылы байланысыңыз</p>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-form-wrap">
+                        <div class="form-success" id="form-success">
+                            ✅ Хабарлама сәтті жіберілді! Жақын арада жауап беремін.
+                        </div>
+
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Аты-жөніңіз *</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Мысалы: Айгүл Нұрланова"
+                                    required
+                                    minlength="2"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Мысалы: example@email.com"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Хабарлама *</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Хабарламаңызды жазыңыз..."
+                                    required
+                                    minlength="10"
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Жіберу</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Әлеуметтік желілер</h3>
+                        <p>Жобаларымды қараңыз немесе тікелей байланысыңыз</p>
+
+                        <div class="social-links">
+                            <a href="https://github.com" class="social-link" target="_blank" rel="noopener">
+                                <span class="social-icon github">GH</span>
+                                <div>
+                                    <strong>GitHub</strong>
+                                    <p style="margin: 0; font-size: 0.85rem;">Жобалар мен репозиторийлер</p>
+                                </div>
+                            </a>
+
+                            <a href="https://t.me" class="social-link" target="_blank" rel="noopener">
+                                <span class="social-icon telegram">TG</span>
+                                <div>
+                                    <strong>Telegram</strong>
+                                    <p style="margin: 0; font-size: 0.85rem;">Жылдам байланыс</p>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener">
+                                <span class="social-icon linkedin">IN</span>
+                                <div>
+                                    <strong>LinkedIn</strong>
+                                    <p style="margin: 0; font-size: 0.85rem;">Кәсіби байланыстар</p>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="contact-banner">
+                            <h3>Ашық жаңа мүмкіндіктерге!</h3>
+                            <p>Фриланс тапсырыстар, стажировка және бірлескен жобаларға дайын</p>
+                        </div>
+
+                        <div class="map-placeholder">
+                            📍 Алматы, Қазақстан — Орналасу картасы
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Веб-әзірлеуші портфолио. HTML & CSS в действии.</p>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="contact.html">Байланыс</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

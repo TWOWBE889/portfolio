@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Орындалған жобалар — Tilda, Figma, GitHub Hackathon, ойындар">
+    <title>Портфолио | Жобалар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">&lt;DevPortfolio /&gt;</a>
+                <button class="menu-toggle" aria-label="Меню ашу">☰</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Басты бет</a></li>
+                    <li><a href="languages.html">Тілдер</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="projects.html" class="active">Жобалар</a></li>
+                    <li><a href="contact.html">Байланыс</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Менің жобаларым</h2>
+                    <p>Tilda, Figma, GitHub Hackathon және өз ойындарым</p>
+                </div>
+
+                <div class="filter-bar" data-filter-group="projects">
+                    <button class="btn btn-filter active" data-filter="all">Барлығы</button>
+                    <button class="btn btn-filter" data-filter="tilda">Tilda</button>
+                    <button class="btn btn-filter" data-filter="figma">Figma</button>
+                    <button class="btn btn-filter" data-filter="site">Сайттар</button>
+                    <button class="btn btn-filter" data-filter="game">Ойындар</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <article class="project-card" data-category="tilda">
+                        <div class="project-preview tilda">🧩</div>
+                        <div class="project-overlay">
+                            <h3>Tilda сайты</h3>
+                            <p>Tilda конструкторы арқылы веб-сайт жасау. Блоктар, анимациялар және zero-code подходпен лендинг құру.</p>
+                            <p class="project-note">⚠️ Жоба сақталмаған — сілтеме жоқ</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Tilda</span>
+                                <span class="tech-tag">No-code</span>
+                                <span class="tech-tag">Лендинг</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="figma">
+                        <div class="project-preview figma">🎨</div>
+                        <div class="project-overlay">
+                            <h3>Figma сайты</h3>
+                            <p>Figma-да веб-сайт макетін жасау: макет, компоненттер және интерфейс дизайны.</p>
+                            <p class="project-note">⚠️ Бұл жобалар жойылған — файлдар сақталмаған</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">UI/UX</span>
+                                <span class="tech-tag">Wireframe</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="site">
+                        <div class="project-preview hackathon">🎲</div>
+                        <div class="project-overlay">
+                            <h3>3D Cube Password Generator</h3>
+                            <p>GitHub Hackathon жобасы — 3D куб айналғанда пароль генерациялайтын интерактивті веб-қосымша.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">3D</span>
+                            </div>
+                            <a href="https://twowbe889.github.io/cubepassgen/" class="btn btn-primary" target="_blank" rel="noopener">Қарау</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="site">
+                        <div class="project-preview site">🌐</div>
+                        <div class="project-overlay">
+                            <h3>Портфолио сайты</h3>
+                            <p>Бұл портфолио жобасы! HTML & CSS модулінің негізгі жобасы. 5 бет, адаптивті дизайн.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <a href="index.html" class="btn btn-primary">Қарау</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="game">
+                        <div class="project-preview game">🎮</div>
+                        <div class="project-overlay">
+                            <h3>Ойындар</h3>
+                            <p>Өзім жасаған ойындар — бағдарламалау тәжірибе ретінде дайындалған, бірақ әлі жарияланбаған.</p>
+                            <p class="project-note">🔒 Жарияланбаған — сілтеме жоқ</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">Canvas</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-title" style="margin-top: 3rem;">
+                    <h2>Жобалардың сипаттамасы</h2>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Жоба</th>
+                                <th>Технологиялар</th>
+                                <th>Қиындықтар</th>
+                                <th>Шешім</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Tilda сайты</td>
+                                <td>Tilda, No-code</td>
+                                <td>Блоктарды дұрыс орналастыру</td>
+                                <td>Tilda шаблондары мен zero-block қолдану</td>
+                            </tr>
+                            <tr>
+                                <td>Figma сайты</td>
+                                <td>Figma, UI/UX</td>
+                                <td>Макет пен компоненттер жүйесі</td>
+                                <td>Auto Layout және компоненттер</td>
+                            </tr>
+                            <tr>
+                                <td>Cube Password Generator</td>
+                                <td>HTML, CSS, JavaScript</td>
+                                <td>3D куб анимациясы</td>
+                                <td>CSS transform және face swap логикасы</td>
+                            </tr>
+                            <tr>
+                                <td>Портфолио</td>
+                                <td>HTML, CSS, JS</td>
+                                <td>Көпбеттік навигация</td>
+                                <td>Біртұтас header/footer шаблоны</td>
+                            </tr>
+                            <tr>
+                                <td>Ойындар</td>
+                                <td>JavaScript, HTML5</td>
+                                <td>Ойын логикасы мен UI</td>
+                                <td>Canvas API және event handling</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Веб-әзірлеуші портфолио. HTML & CSS в действии.</p>
+                <div class="footer-links">
+                    <a href="index.html">Басты бет</a>
+                    <a href="contact.html">Байланыс</a>
+                    <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
